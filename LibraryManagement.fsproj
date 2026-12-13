@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Models/Domain.fs" />
+    <Compile Include="Services/Library.fs" />
+    <Compile Include="Data/JsonStorage.fs" />
+    <Compile Include="UI/Theme.fs" />
+    <Compile Include="UI/Dialogs.fs" />
+    <Compile Include="UI/MainForm.fs" />
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+</Project>
